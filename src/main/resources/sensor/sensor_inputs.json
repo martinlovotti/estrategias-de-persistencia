@@ -1,0 +1,1402 @@
+[
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 9190.892106012296,
+    "unidad": "metros",
+    "fecha": "2025-10-30T19:59:46.077Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "sonido",
+    "valor": 57,
+    "unidad": "dB",
+    "fecha": "2025-10-30T15:32:23.487Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 7.505821920884279,
+    "unidad": "millas",
+    "fecha": "2025-10-30T13:11:55.530Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "sonido",
+    "valor": 26.39,
+    "unidad": "sones",
+    "fecha": "2025-10-30T11:55:43.836Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 1004,
+    "unidad": "hPa",
+    "fecha": "2025-10-30T01:20:36.811Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "presion",
+    "valor": 730,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T16:24:11.833Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "sonido",
+    "valor": 23.54,
+    "unidad": "sones",
+    "fecha": "2025-10-29T20:38:51.000Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "temperatura",
+    "valor": 2,
+    "unidad": "C",
+    "fecha": "2025-10-30T00:08:36.465Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "presion",
+    "valor": 750,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T17:43:56.075Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "temperatura",
+    "valor": 0,
+    "unidad": "C",
+    "fecha": "2025-10-30T13:02:44.248Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "presion",
+    "valor": 777,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T02:10:43.173Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "proximidad",
+    "valor": 15007.914433930693,
+    "unidad": "pies",
+    "fecha": "2025-10-30T01:19:33.070Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "proximidad",
+    "valor": 29760.22014816997,
+    "unidad": "pies",
+    "fecha": "2025-10-30T13:21:31.990Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "temperatura",
+    "valor": 40,
+    "unidad": "C",
+    "fecha": "2025-10-29T18:44:29.400Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "presion",
+    "valor": 0.95,
+    "unidad": "atm",
+    "fecha": "2025-10-29T23:34:44.269Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 14.944495016542309,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T20:12:26.271Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "temperatura",
+    "valor": -12,
+    "unidad": "C",
+    "fecha": "2025-10-29T20:17:59.517Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "sonido",
+    "valor": 6.77,
+    "unidad": "sones",
+    "fecha": "2025-10-30T02:08:43.321Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 22.37,
+    "unidad": "sones",
+    "fecha": "2025-10-30T02:37:24.499Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 723,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T15:31:06.457Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 0.04193426045281834,
+    "unidad": "millas",
+    "fecha": "2025-10-29T23:45:21.569Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 721,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T10:49:38.122Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "temperatura",
+    "valor": 87,
+    "unidad": "F",
+    "fecha": "2025-10-29T20:36:35.579Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": 6,
+    "unidad": "C",
+    "fecha": "2025-10-30T09:08:26.452Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 5808.02983846255,
+    "unidad": "metros",
+    "fecha": "2025-10-30T00:10:04.674Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 6.44,
+    "unidad": "sones",
+    "fecha": "2025-10-30T19:01:02.762Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 260,
+    "unidad": "K",
+    "fecha": "2025-10-29T22:58:36.142Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 7891.590330078006,
+    "unidad": "metros",
+    "fecha": "2025-10-30T13:13:12.076Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 96,
+    "unidad": "dB",
+    "fecha": "2025-10-29T19:09:36.541Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 1,
+    "unidad": "atm",
+    "fecha": "2025-10-30T02:28:39.484Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "temperatura",
+    "valor": 287,
+    "unidad": "K",
+    "fecha": "2025-10-29T22:15:24.521Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "proximidad",
+    "valor": 5001.38954341663,
+    "unidad": "metros",
+    "fecha": "2025-10-29T20:01:19.826Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 36773.61357324758,
+    "unidad": "pies",
+    "fecha": "2025-10-30T11:12:04.633Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 2.486227848066449,
+    "unidad": "millas",
+    "fecha": "2025-10-30T19:27:23.026Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 7.463749264925581,
+    "unidad": "millas",
+    "fecha": "2025-10-30T10:45:21.547Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "presion",
+    "valor": 714,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T13:26:29.639Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 109,
+    "unidad": "dB",
+    "fecha": "2025-10-30T02:13:01.141Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "proximidad",
+    "valor": 6.787606002460089,
+    "unidad": "millas",
+    "fecha": "2025-10-30T01:52:12.585Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 767,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T13:33:35.386Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "presion",
+    "valor": 746,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T20:14:50.532Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 28.58,
+    "unidad": "sones",
+    "fecha": "2025-10-30T18:04:38.234Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "temperatura",
+    "valor": 31,
+    "unidad": "C",
+    "fecha": "2025-10-30T18:38:04.661Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "sonido",
+    "valor": 26.01,
+    "unidad": "sones",
+    "fecha": "2025-10-30T11:40:27.448Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "temperatura",
+    "valor": 34,
+    "unidad": "C",
+    "fecha": "2025-10-30T08:49:17.630Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "proximidad",
+    "valor": 11.8354457518093,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T15:29:14.492Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 733,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T03:34:39.667Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 65,
+    "unidad": "dB",
+    "fecha": "2025-10-29T22:07:55.730Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 0.99,
+    "unidad": "atm",
+    "fecha": "2025-10-30T06:04:38.873Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": -1,
+    "unidad": "C",
+    "fecha": "2025-10-30T00:06:05.635Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "proximidad",
+    "valor": 16922.88946105882,
+    "unidad": "pies",
+    "fecha": "2025-10-29T21:43:03.747Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 758,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T16:38:23.237Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 1035,
+    "unidad": "hPa",
+    "fecha": "2025-10-30T04:08:51.081Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 11803.265685573791,
+    "unidad": "metros",
+    "fecha": "2025-10-30T01:38:39.791Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "proximidad",
+    "valor": 2.1320701433766676,
+    "unidad": "millas",
+    "fecha": "2025-10-30T07:39:03.475Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "proximidad",
+    "valor": 7.108367333206569,
+    "unidad": "millas",
+    "fecha": "2025-10-29T18:45:40.242Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 1.05,
+    "unidad": "atm",
+    "fecha": "2025-10-30T00:03:13.969Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "temperatura",
+    "valor": 299,
+    "unidad": "K",
+    "fecha": "2025-10-30T04:21:01.421Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 0.98,
+    "unidad": "atm",
+    "fecha": "2025-10-30T06:56:43.156Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "presion",
+    "valor": 1.04,
+    "unidad": "atm",
+    "fecha": "2025-10-29T19:23:14.376Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "sonido",
+    "valor": 1.52,
+    "unidad": "sones",
+    "fecha": "2025-10-30T15:37:58.880Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 41,
+    "unidad": "C",
+    "fecha": "2025-10-30T15:50:16.977Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "proximidad",
+    "valor": 13.763842517487593,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T01:13:35.214Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "sonido",
+    "valor": 27.06,
+    "unidad": "sones",
+    "fecha": "2025-10-30T10:23:41.645Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 13.92,
+    "unidad": "sones",
+    "fecha": "2025-10-30T00:48:41.102Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "proximidad",
+    "valor": 4.171560274949835,
+    "unidad": "millas",
+    "fecha": "2025-10-30T15:56:21.216Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 4.080701230818309,
+    "unidad": "millas",
+    "fecha": "2025-10-29T19:18:13.636Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "temperatura",
+    "valor": 273,
+    "unidad": "K",
+    "fecha": "2025-10-29T19:17:51.133Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "proximidad",
+    "valor": 1.0706998624345632,
+    "unidad": "millas",
+    "fecha": "2025-10-30T15:04:30.473Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "proximidad",
+    "valor": 11.10349493808037,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T14:41:55.992Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 61,
+    "unidad": "dB",
+    "fecha": "2025-10-29T21:44:58.579Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "proximidad",
+    "valor": 14672.279923533435,
+    "unidad": "pies",
+    "fecha": "2025-10-30T15:46:09.852Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "presion",
+    "valor": 0.98,
+    "unidad": "atm",
+    "fecha": "2025-10-29T22:38:25.684Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 1.03,
+    "unidad": "atm",
+    "fecha": "2025-10-29T20:29:57.109Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "proximidad",
+    "valor": 15.66247431144231,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T09:49:08.383Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 308,
+    "unidad": "K",
+    "fecha": "2025-10-29T20:15:56.009Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "temperatura",
+    "valor": 32,
+    "unidad": "F",
+    "fecha": "2025-10-30T20:37:31.733Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "sonido",
+    "valor": 11.05,
+    "unidad": "sones",
+    "fecha": "2025-10-30T00:20:40.099Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "presion",
+    "valor": 736,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T03:56:24.187Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "proximidad",
+    "valor": 15.129568791023988,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T19:37:43.638Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 1002,
+    "unidad": "hPa",
+    "fecha": "2025-10-29T23:33:20.491Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 4.16,
+    "unidad": "sones",
+    "fecha": "2025-10-30T06:39:51.413Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 1.02,
+    "unidad": "atm",
+    "fecha": "2025-10-30T00:03:34.918Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 5.805893639913256,
+    "unidad": "millas",
+    "fecha": "2025-10-30T02:35:10.445Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 40,
+    "unidad": "dB",
+    "fecha": "2025-10-29T22:54:04.967Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 271,
+    "unidad": "K",
+    "fecha": "2025-10-30T01:44:46.940Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 1,
+    "unidad": "atm",
+    "fecha": "2025-10-30T06:24:44.834Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 762,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T20:09:59.861Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 54,
+    "unidad": "dB",
+    "fecha": "2025-10-29T18:09:57.128Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 22.24,
+    "unidad": "sones",
+    "fecha": "2025-10-29T23:46:36.295Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "presion",
+    "valor": 1018,
+    "unidad": "hPa",
+    "fecha": "2025-10-30T09:06:48.991Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 775,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T05:22:05.880Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "sonido",
+    "valor": 16.7,
+    "unidad": "sones",
+    "fecha": "2025-10-30T20:01:17.616Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "proximidad",
+    "valor": 50580.0066398462,
+    "unidad": "pies",
+    "fecha": "2025-10-29T21:12:27.024Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 25673.616407618927,
+    "unidad": "pies",
+    "fecha": "2025-10-30T19:59:38.481Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 31.52,
+    "unidad": "sones",
+    "fecha": "2025-10-29T19:56:45.770Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 1.6584255542490673,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T20:33:07.639Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "sonido",
+    "valor": 17.04,
+    "unidad": "sones",
+    "fecha": "2025-10-30T14:57:07.215Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "temperatura",
+    "valor": 116,
+    "unidad": "F",
+    "fecha": "2025-10-30T18:45:21.179Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 15,
+    "unidad": "C",
+    "fecha": "2025-10-30T07:56:06.959Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 737,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T02:33:12.382Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 51,
+    "unidad": "dB",
+    "fecha": "2025-10-30T03:20:02.322Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "sonido",
+    "valor": 18.36,
+    "unidad": "sones",
+    "fecha": "2025-10-30T02:19:17.314Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "sonido",
+    "valor": 102,
+    "unidad": "dB",
+    "fecha": "2025-10-30T12:25:01.183Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": 105,
+    "unidad": "F",
+    "fecha": "2025-10-29T21:56:35.317Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "sonido",
+    "valor": 49,
+    "unidad": "dB",
+    "fecha": "2025-10-29T19:43:16.585Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "sonido",
+    "valor": 21.82,
+    "unidad": "sones",
+    "fecha": "2025-10-30T01:57:23.351Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 954,
+    "unidad": "hPa",
+    "fecha": "2025-10-30T14:25:21.410Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "presion",
+    "valor": 1.03,
+    "unidad": "atm",
+    "fecha": "2025-10-29T18:27:23.464Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "presion",
+    "valor": 730,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T20:11:05.887Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "presion",
+    "valor": 724,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T15:37:51.129Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "proximidad",
+    "valor": 1.8386469202092606,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T06:26:46.224Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "sonido",
+    "valor": 45,
+    "unidad": "dB",
+    "fecha": "2025-10-30T06:29:20.262Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "temperatura",
+    "valor": 321,
+    "unidad": "K",
+    "fecha": "2025-10-30T12:00:54.297Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "temperatura",
+    "valor": 43,
+    "unidad": "C",
+    "fecha": "2025-10-30T17:56:47.433Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "sonido",
+    "valor": 27.22,
+    "unidad": "sones",
+    "fecha": "2025-10-30T19:23:08.229Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 7.73,
+    "unidad": "sones",
+    "fecha": "2025-10-30T11:56:26.123Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "temperatura",
+    "valor": 21,
+    "unidad": "F",
+    "fecha": "2025-10-30T03:51:49.849Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 773,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T02:07:56.975Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "sonido",
+    "valor": 23.47,
+    "unidad": "sones",
+    "fecha": "2025-10-30T03:03:35.760Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "temperatura",
+    "valor": 93,
+    "unidad": "F",
+    "fecha": "2025-10-30T06:24:29.751Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "presion",
+    "valor": 756,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T15:15:01.101Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 3,
+    "unidad": "C",
+    "fecha": "2025-10-30T06:33:48.062Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "temperatura",
+    "valor": 74,
+    "unidad": "F",
+    "fecha": "2025-10-30T12:03:46.800Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "temperatura",
+    "valor": 284,
+    "unidad": "K",
+    "fecha": "2025-10-30T05:25:47.919Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 24.72,
+    "unidad": "sones",
+    "fecha": "2025-10-29T21:03:54.699Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "sonido",
+    "valor": 28.95,
+    "unidad": "sones",
+    "fecha": "2025-10-30T01:05:33.260Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "proximidad",
+    "valor": 13236.236428827477,
+    "unidad": "metros",
+    "fecha": "2025-10-30T16:52:58.752Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 45,
+    "unidad": "dB",
+    "fecha": "2025-10-30T12:17:09.223Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 9.201137795465637,
+    "unidad": "millas",
+    "fecha": "2025-10-30T14:39:57.768Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 106,
+    "unidad": "dB",
+    "fecha": "2025-10-30T00:18:04.670Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 15.08,
+    "unidad": "sones",
+    "fecha": "2025-10-30T10:40:23.802Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "presion",
+    "valor": 779,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T06:01:51.947Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 7.563036517657304,
+    "unidad": "millas",
+    "fecha": "2025-10-30T12:30:09.041Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "temperatura",
+    "valor": 47,
+    "unidad": "C",
+    "fecha": "2025-10-29T19:40:51.769Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "temperatura",
+    "valor": 31,
+    "unidad": "F",
+    "fecha": "2025-10-30T19:33:01.613Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 107,
+    "unidad": "dB",
+    "fecha": "2025-10-30T20:46:54.096Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 14.92,
+    "unidad": "sones",
+    "fecha": "2025-10-30T01:10:49.180Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "temperatura",
+    "valor": 263,
+    "unidad": "K",
+    "fecha": "2025-10-30T04:16:18.861Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 9.316164228256467,
+    "unidad": "millas",
+    "fecha": "2025-10-30T20:02:12.478Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 1.03,
+    "unidad": "atm",
+    "fecha": "2025-10-30T14:04:44.975Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "temperatura",
+    "valor": 26,
+    "unidad": "C",
+    "fecha": "2025-10-30T14:45:37.401Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 731,
+    "unidad": "mmHg",
+    "fecha": "2025-10-29T22:33:25.905Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "sonido",
+    "valor": 54,
+    "unidad": "dB",
+    "fecha": "2025-10-30T20:45:07.181Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "temperatura",
+    "valor": 266,
+    "unidad": "K",
+    "fecha": "2025-10-30T06:51:02.915Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 8.529091327286768,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T18:20:54.838Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "temperatura",
+    "valor": 282,
+    "unidad": "K",
+    "fecha": "2025-10-30T07:29:08.889Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 10.830545470524534,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T17:37:24.235Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "sonido",
+    "valor": 11.73,
+    "unidad": "sones",
+    "fecha": "2025-10-30T19:01:14.471Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 323,
+    "unidad": "K",
+    "fecha": "2025-10-30T06:41:37.660Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "proximidad",
+    "valor": 14.818106530195394,
+    "unidad": "kilometros",
+    "fecha": "2025-10-30T00:57:05.568Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "sonido",
+    "valor": 23.84,
+    "unidad": "sones",
+    "fecha": "2025-10-30T00:39:23.302Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 768,
+    "unidad": "mmHg",
+    "fecha": "2025-10-29T18:05:29.754Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 749,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T20:32:31.702Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "sonido",
+    "valor": 92,
+    "unidad": "dB",
+    "fecha": "2025-10-30T03:24:12.203Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "sonido",
+    "valor": 31.68,
+    "unidad": "sones",
+    "fecha": "2025-10-30T08:40:10.470Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "proximidad",
+    "valor": 1021.1954586537046,
+    "unidad": "metros",
+    "fecha": "2025-10-30T19:08:28.239Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "temperatura",
+    "valor": 285,
+    "unidad": "K",
+    "fecha": "2025-10-30T08:49:21.866Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": 22,
+    "unidad": "F",
+    "fecha": "2025-10-29T22:24:10.925Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 41,
+    "unidad": "F",
+    "fecha": "2025-10-29T22:04:23.040Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "sonido",
+    "valor": 81,
+    "unidad": "dB",
+    "fecha": "2025-10-30T16:00:35.466Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "proximidad",
+    "valor": 4446.075401640782,
+    "unidad": "metros",
+    "fecha": "2025-10-30T04:22:31.636Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": 256,
+    "unidad": "K",
+    "fecha": "2025-10-30T12:31:24.382Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 734,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T02:52:54.694Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "proximidad",
+    "valor": 20414.466894058314,
+    "unidad": "pies",
+    "fecha": "2025-10-30T01:10:40.833Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "temperatura",
+    "valor": 273,
+    "unidad": "K",
+    "fecha": "2025-10-30T13:03:24.038Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "proximidad",
+    "valor": 50815.039487769856,
+    "unidad": "pies",
+    "fecha": "2025-10-30T17:09:04.433Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "temperatura",
+    "valor": 283,
+    "unidad": "K",
+    "fecha": "2025-10-30T02:53:10.041Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "presion",
+    "valor": 750,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T08:10:59.134Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 11.550316040428175,
+    "unidad": "kilometros",
+    "fecha": "2025-10-29T22:21:14.701Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 22175.48535299537,
+    "unidad": "pies",
+    "fecha": "2025-10-30T12:26:21.861Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "presion",
+    "valor": 0.99,
+    "unidad": "atm",
+    "fecha": "2025-10-30T11:42:35.871Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "presion",
+    "valor": 966,
+    "unidad": "hPa",
+    "fecha": "2025-10-30T00:16:10.742Z"
+  },
+  {
+    "sensor_id": "sensor_10",
+    "tipo": "proximidad",
+    "valor": 9.291788141892122,
+    "unidad": "millas",
+    "fecha": "2025-10-30T09:19:25.354Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 29.72,
+    "unidad": "sones",
+    "fecha": "2025-10-30T08:24:30.381Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "temperatura",
+    "valor": 25,
+    "unidad": "F",
+    "fecha": "2025-10-29T22:16:22.509Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "presion",
+    "valor": 1.05,
+    "unidad": "atm",
+    "fecha": "2025-10-30T05:15:06.885Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "sonido",
+    "valor": 89,
+    "unidad": "dB",
+    "fecha": "2025-10-29T23:14:29.991Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "temperatura",
+    "valor": 18,
+    "unidad": "C",
+    "fecha": "2025-10-30T07:57:14.430Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": 32,
+    "unidad": "C",
+    "fecha": "2025-10-30T08:24:49.693Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "presion",
+    "valor": 784,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T02:42:15.110Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 0.97,
+    "unidad": "atm",
+    "fecha": "2025-10-30T08:43:06.439Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 729,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T04:40:53.051Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "presion",
+    "valor": 782,
+    "unidad": "mmHg",
+    "fecha": "2025-10-30T11:50:23.575Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 1.205843749169393,
+    "unidad": "millas",
+    "fecha": "2025-10-29T17:26:36.799Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 39455.1089719657,
+    "unidad": "pies",
+    "fecha": "2025-10-30T02:59:51.340Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "sonido",
+    "valor": 60,
+    "unidad": "dB",
+    "fecha": "2025-10-30T18:56:03.448Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "sonido",
+    "valor": 49,
+    "unidad": "dB",
+    "fecha": "2025-10-30T00:30:12.258Z"
+  },
+  {
+    "sensor_id": "sensor_8",
+    "tipo": "presion",
+    "valor": 0.97,
+    "unidad": "atm",
+    "fecha": "2025-10-30T00:49:36.182Z"
+  },
+  {
+    "sensor_id": "sensor_7",
+    "tipo": "proximidad",
+    "valor": 15.814991510810852,
+    "unidad": "kilometros",
+    "fecha": "2025-10-29T22:33:39.508Z"
+  },
+  {
+    "sensor_id": "sensor_9",
+    "tipo": "presion",
+    "valor": 1.03,
+    "unidad": "atm",
+    "fecha": "2025-10-30T03:19:41.091Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "presion",
+    "valor": 1.02,
+    "unidad": "atm",
+    "fecha": "2025-10-30T13:10:39.024Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "temperatura",
+    "valor": 42,
+    "unidad": "F",
+    "fecha": "2025-10-30T19:28:36.669Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "proximidad",
+    "valor": 46397.87895841759,
+    "unidad": "pies",
+    "fecha": "2025-10-30T18:03:21.141Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "presion",
+    "valor": 987,
+    "unidad": "hPa",
+    "fecha": "2025-10-30T14:58:21.786Z"
+  },
+  {
+    "sensor_id": "sensor_3",
+    "tipo": "temperatura",
+    "valor": 20,
+    "unidad": "F",
+    "fecha": "2025-10-30T00:19:48.250Z"
+  },
+  {
+    "sensor_id": "sensor_4",
+    "tipo": "proximidad",
+    "valor": 5.524905500982012,
+    "unidad": "millas",
+    "fecha": "2025-10-30T09:18:37.072Z"
+  },
+  {
+    "sensor_id": "sensor_6",
+    "tipo": "proximidad",
+    "valor": 44912.775607348274,
+    "unidad": "pies",
+    "fecha": "2025-10-29T22:36:30.228Z"
+  },
+  {
+    "sensor_id": "sensor_2",
+    "tipo": "temperatura",
+    "valor": -8,
+    "unidad": "C",
+    "fecha": "2025-10-30T19:55:50.024Z"
+  },
+  {
+    "sensor_id": "sensor_5",
+    "tipo": "sonido",
+    "valor": 58,
+    "unidad": "dB",
+    "fecha": "2025-10-30T09:16:38.320Z"
+  },
+  {
+    "sensor_id": "sensor_1",
+    "tipo": "presion",
+    "valor": 0.99,
+    "unidad": "atm",
+    "fecha": "2025-10-29T19:39:37.359Z"
+  }
+]

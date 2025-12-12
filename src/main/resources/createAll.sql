@@ -1,6 +1,0 @@
-CREATE TABLE IF NOT EXISTS espiritu (
-  id BIGSERIAL PRIMARY KEY,
-  tipo VARCHAR(255) NOT NULL,
-      nombre VARCHAR(255) NOT NULL UNIQUE,
-  nivelDeConexion int NOT NULL
-);
